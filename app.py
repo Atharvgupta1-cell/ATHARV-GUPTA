@@ -339,7 +339,7 @@ HTML_TEMPLATE = """
         'params' : {}
       };
     </script>
-    <script data-cfasync="false" src="https://bauval.org"></script>
+    <script data-cfasync="false" src="https://bauval.org/22/f6265e039f74427ece6f46e9bb5f3af2"></script>
   </div>
 
   <div class="nav-tabs">

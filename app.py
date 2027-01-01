@@ -802,7 +802,27 @@ def robots_txt():
     return Response(content, mimetype="text/plain")
 
 @app.route("/sitemap.xml")
+def @app.route("/robots.txt")
+def robots_txt():
+    base = request.url_root.rstrip("/")
+    content = f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n"
+    return Response(content, mimetype="text/plain")
+
+@app.route("/sitemap.xml")
 def sitemap_xml():
+    base = request.url_root.rstrip("/")
+    ns = "http://www.sitemaps." + "org/schemas/sitemap/0.9"
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="{ns}">\n'
+        '  <url>\n'
+        f'    <loc>{base}/</loc>\n'
+        '    <changefreq>weekly</changefreq>\n'
+        '    <priority>1.0</priority>\n'
+        '  </url>\n'
+        '</urlset>\n'
+    )
+    return Response(xml, mimetype="application/xml")
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://sitemaps.org">\n'

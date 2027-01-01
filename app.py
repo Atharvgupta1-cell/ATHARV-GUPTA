@@ -802,7 +802,7 @@ def robots_txt():
     return Response(content, mimetype="text/plain")
 
 @app.route("/sitemap.xml")
-def @app.route("/robots.txt")
+ @app.route("/robots.txt")
 def robots_txt():
     base = request.url_root.rstrip("/")
     content = f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n"

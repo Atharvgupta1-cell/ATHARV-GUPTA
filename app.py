@@ -797,7 +797,7 @@ def robots_txt():
     content = (
         "User-agent: *\n"
         "Allow: /\n"
-        "Sitemap: https://onrender.com"
+        "Sitemap: https://atharvs-study-summarizer-2-2.onrender.com"
     )
     return Response(content, mimetype="text/plain")
 
@@ -807,7 +807,7 @@ def sitemap_xml():
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://sitemaps.org">\n'
         '  <url>\n'
-        '    <loc>https://onrender.com</loc>\n'
+        '    <loc>https://atharvs-study-summarizer-2-2.onrender.com</loc>\n'
         '    <changefreq>weekly</changefreq>\n'
         '    <priority>1.0</priority>\n'
         '  </url>\n'
